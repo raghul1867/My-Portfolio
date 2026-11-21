@@ -1,31 +1,29 @@
 # Raghul S — Data Analyst Portfolio
 
-A clean, dark portfolio website built with plain HTML, CSS and JavaScript.
+A dark, editorial-style portfolio built with plain HTML, CSS and JavaScript.
 
-## Open locally
+## Positioning
 
-1. Extract the folder.
-2. Open `index.html` in your browser.
+The site is focused on **Data Analyst internships and entry-level roles**, with emphasis on:
 
-For VS Code:
-- Open the folder in VS Code.
-- Install the **Live Server** extension if you want automatic browser refresh.
-- Right-click `index.html` → **Open with Live Server**.
+- Python
+- SQL
+- Statistics
+- Data visualization
+- Business problem solving
 
-## Before publishing
+## Featured project
 
-Replace:
-- `YOUR_EMAIL@example.com` with your real email.
-- The LinkedIn URL with your LinkedIn profile.
-- The three project placeholders with your actual projects.
+**E-Commerce Sales Analysis** — a 1,200-order synthetic dataset analyzed with Python, Pandas, NumPy, Matplotlib, SQL and Power BI.
 
-Do not claim projects, tools or experience you have not actually completed.
+## Run locally
 
-## Publish with GitHub Pages
+Open `index.html` directly, or use VS Code + Live Server.
 
-Create a repository named something like `portfolio`.
+## Personalize before applying
 
-Then push these files and enable:
-GitHub → Repository → Settings → Pages → Deploy from branch → `main` / root.
+Replace the placeholder email and LinkedIn URL in `index.html` with the real links.
 
-Your site will then be available through your GitHub Pages URL.
+## Deploy
+
+Enable GitHub Pages for the `main` branch and root folder in repository settings.
