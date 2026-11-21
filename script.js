@@ -1,11 +1,10 @@
-// Small interaction: reveal sections as they enter the viewport.
 const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) entry.target.classList.add("visible");
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
   });
 }, { threshold: 0.08 });
 
-document.querySelectorAll(".section, .contact").forEach(el => {
-  el.classList.add("reveal");
-  observer.observe(el);
-});
+document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
