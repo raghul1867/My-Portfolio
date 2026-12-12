@@ -1,3 +1,5 @@
+const items = document.querySelectorAll(".reveal");
+
 const observer = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
     if (entry.isIntersecting) {
@@ -7,4 +9,4 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.08 });
 
-document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+items.forEach((item) => observer.observe(item));
