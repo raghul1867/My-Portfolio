@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Raghul S — Data Analyst portfolio. Python, SQL, statistics and data storytelling.">
+  <meta name="description" content="Raghul S — Data Analyst portfolio. Python, SQL, statistics, Power BI and practical analytics projects.">
   <meta name="theme-color" content="#090b0f">
   <title>Raghul S | Data Analyst</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,43 +13,49 @@
 </head>
 <body>
   <div class="noise"></div>
+
   <nav class="nav">
     <a class="logo" href="#home">RAGHUL<span>.</span></a>
     <div class="nav-links">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
     </div>
-    <a class="nav-cta" href="https://github.com/raghul1867" target="_blank" rel="noopener">GitHub ↗</a>
+    <a class="nav-cta" href="#work">View projects ↓</a>
   </nav>
 
   <main>
     <section id="home" class="hero">
       <div class="hero-copy reveal">
-        <div class="availability"><span></span> OPEN TO INTERNSHIPS & ENTRY-LEVEL ROLES</div>
+        <div class="availability"><span></span> OPEN TO ANALYTICS INTERNSHIPS & ENTRY-LEVEL ROLES</div>
         <p class="eyebrow">DATA ANALYST · BENGALURU, INDIA</p>
         <h1>Data that<br><em>answers</em> questions.</h1>
-        <p class="hero-text">I'm Raghul — a BCA student building practical data analysis skills with Python, SQL, statistics and visualization. I like turning raw tables into decisions people can actually use.</p>
+        <p class="hero-text">I'm Raghul — a BCA student building practical data analysis skills with Python, SQL, statistics and Power BI. I enjoy taking messy data, finding the useful pattern and turning it into a clear business takeaway.</p>
         <div class="buttons">
-          <a class="btn primary" href="#work">Explore my work ↓</a>
+          <a class="btn primary" href="#work">Explore my projects ↓</a>
           <a class="btn secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
         <div class="quick-stats">
           <div><strong>Python</strong><span>Analysis</span></div>
           <div><strong>SQL</strong><span>Querying</span></div>
-          <div><strong>Stats</strong><span>Reasoning</span></div>
+          <div><strong>Power BI</strong><span>Dashboards</span></div>
         </div>
       </div>
 
       <div class="hero-visual reveal">
         <div class="chart-card">
-          <div class="card-top"><span>INSIGHT / 01</span><span>LIVE CASE STUDY</span></div>
-          <div class="chart-title">Revenue by month</div>
-          <div class="chart">
-            <div class="bar b1"></div><div class="bar b2"></div><div class="bar b3"></div><div class="bar b4"></div><div class="bar b5"></div><div class="bar b6"></div><div class="bar b7"></div><div class="bar b8"></div>
+          <div class="card-top"><span>CASE STUDY / 01</span><span>DATA ANALYSIS</span></div>
+          <div class="chart-title">Paid vs unpaid response time</div>
+          <div class="mini-chart">
+            <div class="mini-column"><div class="mini-bar paid"></div><span>PAID</span></div>
+            <div class="mini-column"><div class="mini-bar unpaid"></div><span>UNPAID</span></div>
           </div>
-          <div class="chart-axis"><span>JAN</span><span>APR</span><span>JUL</span><span>OCT</span></div>
-          <div class="chart-note"><span class="dot"></span><strong>Seasonality matters.</strong> Peaks reveal where to look next.</div>
+          <div class="metric-row"><strong>3 days</strong><span>paid median</span><strong>7 days</strong><span>unpaid median</span></div>
+          <div class="chart-note"><span class="dot"></span><strong>16.5 pp gap.</strong> The no-reply rate is much higher for unpaid roles.</div>
         </div>
-        <div class="floating-code">SELECT<br>&nbsp;&nbsp;category, SUM(sales)<br>FROM orders<br>GROUP BY category;</div>
+        <div class="floating-code">SELECT<br>&nbsp;&nbsp;source, hires,<br>&nbsp;&nbsp;hires / applications<br>FROM applications;</div>
       </div>
     </section>
 
@@ -61,8 +67,7 @@
         </div>
         <div class="body-copy">
           <p>I'm pursuing a Bachelor of Computer Applications at <strong>REVA University, Bengaluru</strong>. My current focus is Data Analytics: asking useful questions, cleaning data carefully, finding patterns and communicating what the numbers mean.</p>
-          <p>I'm building toward internship and entry-level Data Analyst roles, while keeping a long-term interest in advanced analytics and machine learning.</p>
-          <a class="text-link" href="https://github.com/raghul1867" target="_blank" rel="noopener">See how I learn on GitHub →</a>
+          <p>I'm building toward Data Analyst internships and entry-level roles, with a long-term interest in advanced analytics and machine learning.</p>
         </div>
       </div>
     </section>
@@ -71,58 +76,74 @@
       <div class="section-label">02 / TOOLKIT</div>
       <div class="section-body">
         <div class="skill-grid">
-          <article class="skill"><span class="skill-no">01</span><h3>Python</h3><p>Pandas, NumPy, Matplotlib and scripting for data cleaning, exploration and analysis.</p></article>
+          <article class="skill"><span class="skill-no">01</span><h3>Python</h3><p>Pandas, NumPy and Matplotlib for cleaning, exploration and analysis.</p></article>
           <article class="skill"><span class="skill-no">02</span><h3>SQL</h3><p>Filtering, joins, aggregations, CTEs and business-focused querying.</p></article>
-          <article class="skill"><span class="skill-no">03</span><h3>Statistics</h3><p>Descriptive statistics, probability and analytical reasoning for interpreting results.</p></article>
-          <article class="skill"><span class="skill-no">04</span><h3>Visualization</h3><p>Turning analytical findings into clear charts and dashboards that tell a story.</p></article>
-          <article class="skill"><span class="skill-no">05</span><h3>Power BI</h3><p>Exploring dashboarding and business reporting to make insights easier to consume.</p></article>
-          <article class="skill"><span class="skill-no">06</span><h3>Problem Solving</h3><p>Structured thinking, logical reasoning and breaking ambiguous problems into measurable questions.</p></article>
+          <article class="skill"><span class="skill-no">03</span><h3>Statistics</h3><p>Descriptive statistics, probability and analytical reasoning.</p></article>
+          <article class="skill"><span class="skill-no">04</span><h3>Power BI</h3><p>Building dashboards and turning analysis into business-friendly reporting.</p></article>
+          <article class="skill"><span class="skill-no">05</span><h3>Excel</h3><p>Cleaning, formulas, pivots and practical business analysis.</p></article>
+          <article class="skill"><span class="skill-no">06</span><h3>Problem Solving</h3><p>Breaking ambiguous questions into measurable, testable steps.</p></article>
         </div>
       </div>
     </section>
 
     <section id="work" class="section work">
-      <div class="section-label">03 / SELECTED WORK</div>
+      <div class="section-label">03 / PROJECTS</div>
       <div class="section-body">
-        <div class="work-intro"><h2>Projects with a<br><em>business question.</em></h2><p>I’d rather show the question, method and outcome than just list a tech stack.</p></div>
+        <div class="work-intro">
+          <h2>Projects with a<br><em>business question.</em></h2>
+          <p>I want each project to show what I was trying to answer, how I worked with the data and what the result means.</p>
+        </div>
 
         <article class="project featured">
           <div class="project-meta"><span>01</span><span>DATA ANALYSIS · PYTHON · SQL · POWER BI</span></div>
           <div class="project-content">
-            <div><h3>E-Commerce Sales Analysis</h3><p>Analyzed a 1,200-order synthetic e-commerce dataset to understand revenue trends, category performance, regional sales, customer value and profit.</p></div>
-            <div class="project-detail"><div><span>QUESTION</span><strong>Where is the business making money?</strong></div><div><span>OUTPUT</span><strong>Analysis + SQL + dashboard-ready insights</strong></div></div>
+            <div>
+              <h3>E-Commerce Sales Analysis</h3>
+              <p>Analyzed a 1,200-order synthetic e-commerce dataset to understand revenue trends, category performance, regional sales, customer value and profit.</p>
+            </div>
+            <div class="project-detail">
+              <div><span>QUESTION</span><strong>Where is the business making money?</strong></div>
+              <div><span>OUTPUT</span><strong>Python analysis, SQL queries and dashboard-ready insights</strong></div>
+            </div>
           </div>
-          <div class="project-footer"><span>Python / Pandas / NumPy / Matplotlib / SQL / Power BI</span><a href="https://github.com/raghul1867/ecommerce-sales-analysis" target="_blank" rel="noopener">View project ↗</a></div>
+          <div class="project-footer">
+            <span>Python / Pandas / NumPy / Matplotlib / SQL / Power BI</span>
+            <a href="https://github.com/raghul1867/ecommerce-sales-analysis" target="_blank" rel="noopener">View project ↗</a>
+          </div>
         </article>
 
-        <div class="mini-projects">
-          <article class="mini-project">
-            <span class="skill-no">02 · IN PROGRESS</span>
-            <h3>Product Analytics Case Study</h3>
-            <p>Next: retention, funnel and feature-usage analysis focused on a real product decision.</p>
-          </article>
-          <article class="mini-project">
-            <span class="skill-no">03 · BUILDING NEXT</span>
-            <h3>SQL Business Case Study</h3>
-            <p>A deeper SQL project built around joins, CTEs, window functions and actionable KPIs.</p>
-          </article>
-        </div>
-
-        <div class="github-strip">
-          <div><span class="eyebrow">MORE PROOF OF WORK</span><h3>Problem solving in public.</h3></div>
-          <a href="https://github.com/raghul1867/LeetCode__Solutions" target="_blank" rel="noopener">LeetCode solutions ↗</a>
-        </div>
+        <article class="project">
+          <div class="project-meta"><span>02</span><span>WORK SAMPLE · PYTHON · PANDAS · DATA CLEANING</span></div>
+          <div class="project-content">
+            <div>
+              <h3>Priberry — Job Board Application Analysis</h3>
+              <p>Analyzed 1,206 student applications to evaluate hiring-source efficiency, application completion and employer response times. Cleaned duplicate records and compared paid versus unpaid roles.</p>
+            </div>
+            <div class="project-detail">
+              <div><span>QUESTION</span><strong>Which channels and behaviours are linked with better outcomes?</strong></div>
+              <div><span>OUTPUT</span><strong>Reproducible analysis, chart and manager recommendation</strong></div>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span>Python / Pandas / Matplotlib</span>
+            <a href="https://github.com/raghul1867/priberry-data-work-sample" target="_blank" rel="noopener">View work sample ↗</a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="section process">
-      <div class="section-label">04 / PROCESS</div>
+    <section id="certifications" class="section certifications">
+      <div class="section-label">04 / CERTIFICATIONS</div>
       <div class="section-body">
-        <div class="process-grid">
-          <div><span>01</span><h3>Frame</h3><p>Turn a vague business problem into a measurable question.</p></div>
-          <div><span>02</span><h3>Prepare</h3><p>Clean, validate and understand the data before trusting it.</p></div>
-          <div><span>03</span><h3>Analyze</h3><p>Explore trends, segments and relationships that answer the question.</p></div>
-          <div><span>04</span><h3>Explain</h3><p>Translate the result into a clear takeaway and next action.</p></div>
+        <div class="work-intro">
+          <h2>Certifications &amp;<br><em>credentials.</em></h2>
+          <p>Relevant certifications will be listed here with the issuing organization, year and credential details.</p>
+        </div>
+
+        <div class="cert-placeholder">
+          <span class="skill-no">READY TO UPDATE</span>
+          <h3>Certification details coming next.</h3>
+          <p>This section is intentionally kept clean until the certification list is added.</p>
         </div>
       </div>
     </section>
@@ -130,9 +151,8 @@
     <section id="contact" class="contact">
       <p class="eyebrow">05 / CONTACT</p>
       <h2>Let’s find the signal<br><em>in the noise.</em></h2>
-      <p>Open to data analyst internships, entry-level opportunities and interesting analytics projects.</p>
+      <p>Open to Data Analyst internships, entry-level opportunities and analytics projects.</p>
       <div class="contact-links">
-        <a href="https://github.com/raghul1867" target="_blank" rel="noopener">GitHub ↗</a>
         <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
         <a href="mailto:YOUR_EMAIL@example.com">Email ↗</a>
       </div>
