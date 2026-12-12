@@ -1,29 +1,30 @@
 # Raghul S — Data Analyst Portfolio
 
-A dark, editorial-style portfolio built with plain HTML, CSS and JavaScript.
+A minimal single-page portfolio built with plain HTML, CSS and JavaScript.
 
-## Positioning
+## Sections
+- Intro
+- Skills
+- Projects
+- Certifications
+- Education
+- Contact
 
-The site is focused on **Data Analyst internships and entry-level roles**, with emphasis on:
-
-- Python
-- SQL
-- Statistics
-- Data visualization
-- Business problem solving
-
-## Featured project
-
-**E-Commerce Sales Analysis** — a 1,200-order synthetic dataset analyzed with Python, Pandas, NumPy, Matplotlib, SQL and Power BI.
+## Projects
+- E-Commerce Sales Analysis
+- Priberry — Job Board Application Analysis
+- Business Analysis Portfolio
 
 ## Run locally
+Open `index.html` in a browser, or use VS Code with Live Server.
 
-Open `index.html` directly, or use VS Code + Live Server.
+## Before publishing
+Replace:
+- `YOUR_EMAIL@example.com` with your real email.
+- The LinkedIn URL with your actual profile.
+- The certification placeholder with the certificates you want displayed.
 
-## Personalize before applying
+## GitHub Pages
+Use GitHub → Repository → Settings → Pages → Deploy from branch → `main` / root.
 
-Replace the placeholder email and LinkedIn URL in `index.html` with the real links.
-
-## Deploy
-
-Enable GitHub Pages for the `main` branch and root folder in repository settings.
+This version intentionally does not include a GitHub contribution/green-commit section.
